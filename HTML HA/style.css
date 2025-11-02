@@ -1,0 +1,308 @@
+:root {
+    --couleur-primaire: #ffd700; /* Jaune or */
+    --couleur-fond: #121212; /* Gris très foncé / Noir */
+    --couleur-secondaire: #1e1e1e; /* Gris foncé pour sections */
+    --couleur-texte: #f0f0f0; /* Blanc cassé */
+    --couleur-texte-sombre: #b3b3b3; /* Gris clair */
+    --padding-section: 60px 5%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--couleur-primaire);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #fff;
+}
+
+h1, h2, h3 {
+    color: var(--couleur-texte);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.5em;
+    text-align: center;
+    border-bottom: 3px solid var(--couleur-primaire);
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 50px;
+}
+
+/* --- Navigation --- */
+.navbar {
+    background-color: var(--couleur-secondaire);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--couleur-primaire);
+}
+
+.navbar a {
+    color: var(--couleur-texte);
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+/* --- Sections Générales --- */
+.section-sombre {
+    background-color: var(--couleur-secondaire);
+    padding: var(--padding-section);
+    text-align: center;
+}
+
+.section-claire {
+    background-color: var(--couleur-fond);
+    padding: var(--padding-section);
+    text-align: center;
+}
+
+.btn-principal {
+    display: inline-block;
+    background-color: var(--couleur-primaire);
+    color: var(--couleur-fond);
+    padding: 10px 25px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #fff;
+    color: var(--couleur-fond);
+}
+
+/* --- Section Accueil (Hero) --- */
+.hero {
+    padding: 100px 5% 50px;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    text-align: left;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.presentation-texte {
+    max-width: 60%;
+}
+
+.hero-photo img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%; /* Image ronde */
+    border: 5px solid var(--couleur-primaire);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-top: 0;
+    color: #fff;
+}
+
+/* --- Parcours/Timeline (Adapté à un style simple et épuré) --- */
+.timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.timeline-item {
+    background-color: var(--couleur-secondaire);
+    padding: 20px;
+    border-left: 4px solid var(--couleur-primaire);
+    margin: 15px 0;
+    width: 80%;
+    text-align: left;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Grilles Compétences et Projets --- */
+.competences-grille, .projets-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.projets-grille h3 { 
+    color: #ffd700;
+}
+.timeline-item h3{
+    color: #ffd700;
+}
+.comp-item, .projet-item {
+    background-color: var(--couleur-secondaire);
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.comp-item:hover, .projet-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+}
+
+.comp-item h3, .projet-item h3 {
+    color: var(--couleur-primaire);
+    font-size: 1.2em;
+}
+
+/* --- Contact --- */
+#contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-infos {
+    margin-bottom: 30px;
+    background-color: var(--couleur-fond);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    width: 80%;
+    max-width: 500px;
+    text-align: left;
+}
+
+.contact-photo {
+    width: 150px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 3px solid var(--couleur-primaire);
+    margin-top: 20px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte-sombre);
+    text-align: center;
+    padding: 20px 5%;
+    border-top: 1px solid var(--couleur-secondaire);
+}
+
+/* --- Responsive Design (Pour les petits écrans) --- */
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .presentation-texte {
+        max-width: 100%;
+        order: 2; /* Place le texte en dessous de la photo */
+    }
+    .hero-photo {
+        order: 1; /* Place la photo en haut */
+        margin-bottom: 30px;
+    }
+    .navbar {
+        flex-direction: column;
+    }
+    .navbar nav a {
+        margin: 5px 10px;
+        display: inline-block;
+    }
+    h2 {
+        font-size: 2em;
+    }
+}
+span{
+    color: #ffd700;
+
+}
+/* --- Styles spécifiques au Tableau de Compétences --- */
+.tableau-competences {
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto;
+    overflow-x: auto; /* Permet le défilement horizontal sur petits écrans */
+}
+
+.tableau-competences table {
+    width: 100%;
+    border-collapse: collapse; /* Enlève les doubles bordures */
+    text-align: left;
+    background-color: var(--couleur-fond); /* Fond plus sombre pour les lignes */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    overflow: hidden; /* Assure que les coins arrondis fonctionnent */
+}
+
+/* En-tête du tableau */
+.tableau-competences thead th {
+    background-color: var(--couleur-primaire);
+    color: var(--couleur-fond);
+    padding: 15px 20px;
+    font-size: 1.1em;
+    text-transform: uppercase;
+}
+
+/* Corps du tableau (lignes de données) */
+.tableau-competences tbody td {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--couleur-secondaire);
+    color: var(--couleur-texte);
+}
+
+/* Alternance de couleurs pour une meilleure lisibilité */
+.tableau-competences tbody tr:nth-child(even) {
+    background-color: #1a1a1a; /* Ligne paire un peu plus claire que le fond */
+}
+
+.tableau-competences tbody tr:hover {
+    background-color: #2a2a2a; /* Changement de couleur au survol de la ligne */
+    color: var(--couleur-primaire);
+    cursor: default;
+}
+
+/* Style de la petite phrase descriptive */
+.sous-titre {
+    font-style: italic;
+    color: var(--couleur-texte-sombre);
+    margin-bottom: 20px;
+}
+
+/* Retirer le style de la grille précédente pour éviter tout conflit */
+.competences-grille {
+    display: none; 
+}
